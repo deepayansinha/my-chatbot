@@ -1,36 +1,174 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 My Chatbot
 
-## Getting Started
+An AI-powered chatbot built with **React + TypeScript + Vite**, powered by **OpenAI** and **xAI (Grok)** APIs.
 
-First, run the development server:
+## 🌐 Demo
+
+```text
+https://my-chatbot-weld-one.vercel.app/
+```
+
+## 📦 Repository
+
+```text
+https://github.com/deepayansinha/my-chatbot
+```
+
+---
+
+## 🚀 Features
+
+* AI-powered conversations
+* OpenAI API integration
+* xAI (Grok) API integration
+* Fast and responsive UI
+* Secure API key management
+* Error handling & loading states
+* Vercel deployment
+
+---
+
+## 🛠️ Tech Stack
+
+```text
+React
+TypeScript
+Vite
+JavaScript
+HTML5
+CSS3
+OpenAI API
+xAI Grok API
+REST API
+Vercel
+```
+
+---
+
+## ⚙️ Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/deepayansinha/my-chatbot.git
+```
+
+### Move into the project
+
+```bash
+cd my-chatbot
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+---
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the project root.
+
+```env
+VITE_OPENAI_API_KEY=your_openai_api_key
+VITE_GROK_API_KEY=your_grok_api_key
+```
+
+---
+
+## ▶️ Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:5173
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📦 Build for Production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 👀 Preview Production Build
 
-## Deploy on Vercel
+```bash
+npm run preview
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📚 What I Learned
+
+* Integrating multiple LLM APIs
+* API authentication & security
+* Prompt engineering
+* Async request handling
+* React state management
+* Responsive UI development
+* Production deployment with Vercel
+
+---
+
+## 📁 Project Structure
+
+```text
+my-chatbot/
+├── public/
+├── src/
+│   ├── components/
+│   ├── assets/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── ...
+├── .env
+├── package.json
+├── vite.config.ts
+└── README.md
+```
+
+---
+
+## 🤝 Contributing
+
+```bash
+# Fork the repository
+# Create a feature branch
+git checkout -b feature/new-feature
+
+# Commit changes
+git commit -m "Add new feature"
+
+# Push changes
+git push origin feature/new-feature
+
+# Open a Pull Request
+```
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
+
+---
+
+## 👨‍💻 Author
+
+**Deepayan Sinha**
+
+GitHub:
+
+```text
+https://github.com/deepayansinha
+```
